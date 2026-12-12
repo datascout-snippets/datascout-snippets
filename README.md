@@ -1,27 +1,52 @@
-# 💫 About Me:
-🔭 **I’m currently working on:**  <br>Data Analytics/ML related project and Learning Blockchain to fastrack its devolment.<br><br>👯 **I’m looking to collaborate on:**  <br>Data Modelling and Blockchain Projects<br><br>🌱 **I’m currently learning:**  <br>Advanced DSA with ML combined with Data Analytics and Blockchain related services <br><br>💬 **Ask me about:**  <br>Python, Power BI, Tensorflow, Pandas, Pytorch, and any other ML related data analytics questions.<br><br>⚡ **Fun fact:**  <br>
-<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="450" border_radius=10 >
-<br>
-I love food.
+# Hi, I'm Gyan Prakash Patra
 
-## 🌐 Socials:
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/Gyan3168) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/partime_artisan) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gyan-prakash-patra-037671141) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/13952209) 
+**Data Analyst | SQL · Python · Power BI**
 
-# 💻 Tech Stack:
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Tensorflow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white) ![Sci-kit Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+I turn raw data into KPI dashboards and clear, actionable insights. I have an Electronics and Communication Engineering degree and worked as an Assistant Electrical/Electronic Officer at A.P. Moller–Maersk, so I am used to diagnosing root causes, working with sensor and operational data, and keeping records accurate. I am building that into a career in data analytics and data science.
 
- # 🐍 My Contributions:
- ![](https://raw.githubusercontent.com/datascout-snippets/datascout-snippets/output/github-contribution-grid-snake.svg)
- 
-# 📊 GitHub Stats:
-![Gyan's GitHub stats](https://github-readme-stats.vercel.app/api?username=datascout-snippets&show_icons=true&theme=dark&border_radius=10)
-![](https://github-readme-streak-stats.herokuapp.com/?user=datascout-snippets&theme=dark&hide_border=false&border_radius=10)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=datascout-snippets&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact&border_radius=10)
+**Open to:** Data Analyst · Business Intelligence · Business Analyst · Junior Data Scientist roles and internships
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=datascout-snippets&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&border_radius=10)
+📍 New Delhi, India · 📧 [patra.gyanprakash@gmail.com](mailto:patra.gyanprakash@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/gyan-prakash-patra-037671141/)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=datascout-snippets&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Data science
+
+| Project | Tools | What it shows |
+|---|---|---|
+| **[HR Attrition Prediction](https://github.com/datascout-snippets/hr-attrition-prediction)** | Python, scikit-learn | Predicts who is likely to leave (ROC-AUC 0.88, 85% recall on leavers) and shows overtime is the strongest driver. Includes data cleaning, model comparison with cross-validation and feature importance. |
+
+## Data analytics projects
+
+| Project | Tools | What I found |
+|---|---|---|
+| **[Superstore Sales Dashboard and Forecast](https://github.com/datascout-snippets/Product-Sales-Data-Analytics)** | Power BI, DAX | $1.6M in sales, 22K units sold across 3,003 orders. West and East drove 62% of revenue; Standard Class shipping 58% of sales. Includes a 15-day sales forecast. |
+| **[HR Attrition Analytics](https://github.com/datascout-snippets/HR-Data-Analytics)** | Power BI | Across 1,423 employees, 48% of attrition was in the 26–35 age group and 69% of leavers earned under 5K. |
+| **[Hospital ER Visit Analytics](https://github.com/datascout-snippets/Healthcare-Data-Analytics)** | Power BI, DAX | Of 9,216 ER visits, 58.6% had no formal referral, and visits grew 12.4% year on year. |
+| **[Flight Status and Air Traffic Analysis](https://github.com/datascout-snippets/Flight-Status-Data-Analytics)** | Power BI | 38% of flights were delayed but only 2% were cancelled: the problem is lateness, not no-shows. |
+| **[T20 World Cup Player Analytics](https://github.com/datascout-snippets/CWC-T20-Data-Analytics)** | Power BI, DAX, Python | Web-scraped player data, role-based segmentation and an interactive Final 11 picker that recalculates team stats live. |
+| **[Music Store SQL Analysis](https://github.com/datascout-snippets/Music-Store-Analytics-using-SQL)** | PostgreSQL | Joins, CTEs, window functions and subqueries across an 11-table schema, with top-per-country queries solved two ways. |
+| **[Diwali Sales EDA](https://github.com/datascout-snippets/Diwali-Sales-Data-Analytics-using-Python)** | Python, Pandas, Seaborn | Cleaned 11K+ customer records; women aged 26–35 from UP, Maharashtra and Karnataka are the highest-spending group. |
+
+## Software projects (private repositories, code walkthrough on request)
+
+| Project | Stack | What it is |
+|---|---|---|
+| **NiryatOS** | Next.js, TypeScript, Supabase, Gemini, Razorpay | Export invoicing, HS-code search over 12,600+ codes, AI compliance checks and FIRC/BRC payment tracking for Indian exporters. |
+| **For Loop** | Laravel, Livewire, Filament | Ordering pages with UPI payment and WhatsApp alerts for local restaurants and shops, plus a customer win-back tool. |
+
+## Skills
+
+- **SQL:** PostgreSQL, MySQL. Joins, CTEs, subqueries, window functions, aggregations.
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.
+- **BI and reporting:** Power BI (DAX, data modeling, KPI dashboards), Tableau, Looker Studio.
+- **Excel:** PivotTables, Power Query, XLOOKUP and INDEX-MATCH.
+- **Practice:** Data cleaning and validation, exploratory data analysis, trend and anomaly analysis, Git and GitHub.
+
+## Open source
+
+- Contributing to [WaveDudeNext](https://github.com/wavedudenext/WaveDudeNext), a 2D optics wave simulator (C#/.NET). <!-- Add links to your merged pull requests here, or delete this section until you have one. -->
+
+## Get in touch
+
+The best way to reach me is by email. I'm happy to walk through any project or dashboard.
